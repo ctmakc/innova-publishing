@@ -8,6 +8,15 @@ Open digital library and catalog of books, philosophical essays, and founder gui
 
 ## Published Works
 
+### Latest Release: Digital Nomad 2027: Taxes, Banks, and Jurisdictions
+*By Maksym Stepanenko · 2026 · English*
+
+- **Book Page:** [https://ctmakc.github.io/innova-publishing/digital-nomad-taxes-banks-jurisdictions/](https://ctmakc.github.io/innova-publishing/digital-nomad-taxes-banks-jurisdictions/)
+- **Read Online (Web Reader):** [https://guides.mmix.biz/en/digital-nomad/](https://guides.mmix.biz/en/digital-nomad/)
+- **License:** CC BY-NC-ND 4.0 International
+- **Formats available:** EPUB, PDF
+- **Description:** A practical guide for freelancers, entrepreneurs, and remote employees who work from different countries. The 2027 edition was checked against official sources in November 2026. It covers tax residency and the 183-day rule, FEIE, CRS and the new CARF exchange of crypto-asset data, digital nomad visas in Portugal, Spain, Croatia, Greece, the UAE, Thailand, and Estonia, Portugal's IFICI regime in place of NHR, Georgia's 1% rate and its new work permit rules, Wise, Revolut, Mercury, Stripe Atlas, Delaware tax, and the end of BOI reporting for US LLCs. Translated from the Russian. Prepared with the help of AI tools.
+
 ### 1. Starting a Business in Canada: From Idea to First Contract — Federal and provincial levels, the CRA, GST/HST, and your bank account
 *By Maksym Stepanenko · 2026*
 
