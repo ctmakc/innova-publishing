@@ -25,6 +25,8 @@ The selected direction passes the four tests: the cover and named guide topics m
 
 Headings use Barlow Semi Condensed; body text uses Atkinson Hyperlegible; edition and topic numbers use Space Mono. The layout uses square corners and hairline rules. No decorative map, invented destination data, testimonials, or related-guide promotion is added.
 
+The five Latin font files are self-hosted under their OFL licenses in `assets/fonts/`, so the first screen does not wait on a third-party font stylesheet.
+
 ## Page requirements
 
 - H1, subtitle, description, author, files, and online reader come from the supplied book record and its source EPUB/PDF metadata.
@@ -42,4 +44,4 @@ The 631-entry design index has no Innova Publishing page entry. The closest Inno
 
 Cycle 1 at 390 px showed a long cover caption and the sticky-action footer reserve left excess blank space. The first desktop capture also caught the title reveal mid-transition. The second pass shortened the caption, tightened the safe-area spacing, and added the dashed topic index. A third pass removed automatic entrance animations above the fold so the title, cover, and action appear immediately; the topic rows keep their one-time scroll reveal. Final full-page captures are `/tmp/innova-guide10-final-390.png` and `/tmp/innova-guide10-final-1440.png`.
 
-Final review: the title, cover, and EPUB action lead at both widths; the five topic rows and edition facts remain readable on mobile; the supplied cover occupies 21% of the mobile first screen and 22% of desktop. `hero-image-check` and `ui-polish-check` both exit 0. Contrast has no failures, JSON-LD lint reports 2 pages with 0 errors and 0 warnings, and `sloplint` reports no hits. The reduced-motion state keeps all page content visible.
+Final review: the title, cover, and EPUB action lead at both widths; the five topic rows and edition facts remain readable on mobile; the supplied cover occupies 21% of the mobile first screen and 22% of desktop. `hero-image-check` and `ui-polish-check` both exit 0. Contrast has no failures, JSON-LD lint reports 2 pages with 0 errors and 0 warnings, and `sloplint` reports no hits. Lighthouse 13 desktop reports performance 90, accessibility 100, and best practices 100 (FCP 0.3 s, LCP 0.5 s, TBT 0 ms). The reduced-motion state keeps all page content visible.
