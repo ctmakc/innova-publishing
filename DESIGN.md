@@ -32,7 +32,7 @@ Headings use Barlow Semi Condensed; body text uses Atkinson Hyperlegible; editio
 - EPUB is the primary action; PDF and the online reader remain available as secondary actions.
 - A 390 px sticky EPUB button appears after the opening screen and stays within 64 px high.
 - The Book JSON-LD, canonical, Open Graph image, catalog entry, and sitemap URL all describe the same public page.
-- Motion uses a short cover reveal and a one-time topic-line reveal. It honors `prefers-reduced-motion`; all content remains visible without JavaScript.
+- The topic index and its five rows reveal once as the reader reaches the list. `prefers-reduced-motion` disables the reveal, and the full list remains visible without JavaScript.
 
 ## Ledger comparison
 
@@ -40,6 +40,6 @@ The 631-entry design index has no Innova Publishing page entry. The closest Inno
 
 ## Screenshot review
 
-Cycle 1 at 390 px showed a long cover caption and the sticky-action footer reserve left excess blank space. The first desktop capture also caught the title reveal mid-transition. The second pass shortened the caption, moved the entrance animation to the download group, tightened the safe-area spacing, and added the dashed topic index. Cycle 2 full-page captures are `/tmp/innova-guide10-final-390.png` and `/tmp/innova-guide10-final-1440.png`.
+Cycle 1 at 390 px showed a long cover caption and the sticky-action footer reserve left excess blank space. The first desktop capture also caught the title reveal mid-transition. The second pass shortened the caption, tightened the safe-area spacing, and added the dashed topic index. A third pass removed automatic entrance animations above the fold so the title, cover, and action appear immediately; the topic rows keep their one-time scroll reveal. Final full-page captures are `/tmp/innova-guide10-final-390.png` and `/tmp/innova-guide10-final-1440.png`.
 
 Final review: the title, cover, and EPUB action lead at both widths; the five topic rows and edition facts remain readable on mobile; the supplied cover occupies 21% of the mobile first screen and 22% of desktop. `hero-image-check` and `ui-polish-check` both exit 0. Contrast has no failures, JSON-LD lint reports 2 pages with 0 errors and 0 warnings, and `sloplint` reports no hits. The reduced-motion state keeps all page content visible.
