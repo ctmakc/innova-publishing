@@ -1,0 +1,96 @@
+{
+  "_note": "Book folder -> the service page a reader goes to. After editing run: npm run sync && npm run check",
+  "utm": "utm_source=innova-publishing&utm_medium=referral&utm_campaign=book-catalog",
+  "books": {
+    "how-to-get-a-duns-number": {
+      "id": "guide-01-duns", "url": "https://innovacg.com/en/services/entity-identifiers", "by": "INNOVA Consulting Group",
+      "title": "Get help with a D-U-N-S Number",
+      "text": "INNOVA Consulting Group checks which code your company needs, matches the documents to your incorporation papers and handles the correspondence until the number is issued.",
+      "link": "D-U-N-S and NCAGE registration"
+    },
+    "business-credit-score-from-zero-to-paydex-80": {
+      "id": "guide-02-business-credit", "url": "https://innovacg.com/en/usa/banking", "by": "INNOVA Consulting Group",
+      "title": "Open a US business account",
+      "text": "INNOVA Consulting Group helps companies open an account with a US bank. It matches the bank to your business model and handles the EIN and ITIN.",
+      "link": "US business banking"
+    },
+    "sam-gov-and-us-government-contracts": {
+      "id": "guide-03-samgov", "url": "https://innovacg.com/en/services/entity-identifiers", "by": "INNOVA Consulting Group",
+      "title": "Get help with SAM.gov registration",
+      "text": "INNOVA Consulting Group prepares the documents for the Unique Entity ID and SAM.gov, makes sure they match your incorporation papers and answers the queries that come back.",
+      "link": "SAM.gov, UEI and NCAGE registration"
+    },
+    "starting-a-business-in-canada-from-idea-to-first-contract": {
+      "id": "guide-04-canada-biz", "url": "https://innovacg.com/en/canada/incorporation", "by": "INNOVA Consulting Group",
+      "title": "Register your company in Canada",
+      "text": "INNOVA Consulting Group picks the jurisdiction with you, incorporates the company and provides the registered office, minute book and share register.",
+      "link": "Canada incorporation"
+    },
+    "ai-agents-for-small-business": {
+      "id": "guide-05-ai-agents", "url": "https://www.innovaconsult.ca/ai-automation", "by": "INNOVA Consult, Ottawa",
+      "title": "Have the automation built for you",
+      "text": "INNOVA Consult in Ottawa builds AI automation for Canadian businesses. Describe the task you want off your hands on the service page.",
+      "link": "AI automation for Canadian businesses"
+    },
+    "seo-and-geo-2027": {
+      "id": "guide-06-seo-geo", "url": "https://mmix.biz/promotion-in-ai-search-and-llm-systems", "by": "Marketing MIX",
+      "title": "Hand over your SEO and GEO",
+      "text": "Marketing MIX works on how Google, ChatGPT, Gemini and Perplexity read a business website. The studio was founded in 2012 and is based in Ottawa.",
+      "link": "SEO and GEO for your website"
+    },
+    "grants-for-tech-startups": {
+      "id": "guide-07-grants", "url": "https://www.innovaconsult.ca/funding", "by": "INNOVA Consult, Ottawa",
+      "title": "Plan a project around a funding program",
+      "text": "Your business applies in its own name. INNOVA Consult in Ottawa scopes and builds the AI or software work that the program pays for.",
+      "link": "Funding for AI and software projects in Canada"
+    },
+    "immigration-through-business": {
+      "id": "guide-08-immigration", "url": "https://innovacg.com/en/services/immigration", "by": "INNOVA Consulting Group",
+      "title": "Get help with business immigration",
+      "text": "INNOVA Consulting Group helps choose the route, assembles the documents and prepares the application alongside the company setup.",
+      "link": "Business immigration and relocation"
+    },
+    "apple-developer-account-from-duns-to-the-app-store": {
+      "id": "guide-09-apple-dev", "url": "https://mmix.biz/mobile-app-development", "by": "Marketing MIX",
+      "title": "Have your app built",
+      "text": "Marketing MIX in Ottawa designs and builds mobile apps for small businesses and startups, from a first version to launch.",
+      "link": "Mobile app development"
+    },
+    "digital-nomad-taxes-banks-jurisdictions": {
+      "id": "guide-10-digital-nomad", "url": "https://innovacg.com/en/services/tax-accounting", "by": "INNOVA Consulting Group",
+      "title": "Get help with a company abroad",
+      "text": "INNOVA Consulting Group keeps the books for companies registered abroad and tracks the filing deadlines. Tax structure is reviewed separately for each case.",
+      "link": "Accounting and tax for a company abroad"
+    },
+    "trademarks-uspto-cipo-and-the-madrid-protocol": {
+      "id": "guide-11-trademark", "url": "https://innova.ua/en/services/trademark-registration/", "by": "INNOVA, Ukraine",
+      "title": "Registering a brand in Ukraine as well?",
+      "text": "INNOVA searches for similar marks, files the application with the Ukrainian office and follows it through to the certificate.",
+      "link": "Trademark registration in Ukraine"
+    },
+    "the-uae-and-dubai-zero-taxes-free-zones-and-life-as-an-entrepreneur": {
+      "id": "guide-12-uae", "url": "https://innovacg.com/en/uae/incorporation", "by": "INNOVA Consulting Group",
+      "title": "Set up your company in the UAE",
+      "text": "INNOVA Consulting Group helps non-residents choose between a free zone and the mainland and takes care of the company, residence visa and bank account.",
+      "link": "UAE company formation"
+    },
+    "portugal-nhr-tech-visa-and-life-under-the-atlantic-sun": {
+      "id": "guide-13-portugal", "url": "https://innovacg.com/en/portugal", "by": "INNOVA Consulting Group",
+      "title": "Set up your company in Portugal",
+      "text": "INNOVA Consulting Group coordinates the incorporation, the choice between a subsidiary and a branch, tax and reporting. Residence is assessed separately.",
+      "link": "Company formation in Portugal"
+    },
+    "pagespeed-insights": {
+      "id": "guide-32-pagespeed-insights", "url": "https://mmix.biz/website-rescue-and-migration", "by": "Marketing MIX",
+      "title": "Have your website made faster",
+      "text": "Marketing MIX in Ottawa moves slow Wix, Squarespace and WordPress sites to a fast static build and keeps the old addresses working.",
+      "link": "Website repair and migration"
+    },
+    "the-creator-beyond-obedience": {
+      "id": "tvorez", "url": "https://mmix.biz/personal-brand-website", "by": "Marketing MIX",
+      "title": "Writing a book of your own?",
+      "text": "Marketing MIX builds websites for authors, with a page for the book, excerpts, interviews and links to where readers can get it.",
+      "link": "Websites for authors and experts"
+    }
+  }
+}
