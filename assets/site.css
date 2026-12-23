@@ -16,3 +16,11 @@
 .consent button{flex:1;min-height:44px;padding:8px 14px;border:1px solid var(--s-link);background:transparent;color:var(--s-link);font:inherit;font-weight:600;cursor:pointer}
 .consent button:focus-visible,.svc-link:focus-visible,.book-service a:focus-visible{outline:3px solid var(--s-link);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){.svc-link span,.book-service a span{transition:none!important}}
+/* Phone polish for the two older page templates */
+@media(max-width:820px){
+.hero .edition{text-transform:none;letter-spacing:0}
+.sticky-download{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
+.sticky-download~footer{padding-bottom:64px}
+.synopsis-box,.toc-section,.author-section{padding:20px!important}
+.mobile-sticky-cta{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
+}

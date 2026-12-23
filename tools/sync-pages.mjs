@@ -39,6 +39,9 @@ for (const page of pages()) {
     html = before(html, hit[1], part('service', block(page, hit[0])), file);
   }
   if (page === '') {
+    let n = 0; // only the first cover loads at once, the rest wait until the reader scrolls to them
+    html = html.replace(/(<div class="book-card-cover">[\s\S]*?<img )([^>]*)>/g, (_, a, attrs) =>
+      `${a}${attrs.replace(/ (?:fetchpriority|loading|decoding)="[^"]*"/g, '')} ${n++ ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"'}>`);
     html = html.replace(/<article class="book-card[^>]*>[\s\S]*?<\/article>/g, (card) => {
       const slug = Object.keys(cfg.books).find((b) => card.includes(`href="${b}/"`) || card.includes(`/innova-publishing/${b}/"`));
       if (!slug) throw new Error(`index.html: a card without a book from services.json: ${card.slice(0, 200)}`);
