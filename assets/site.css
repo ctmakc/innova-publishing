@@ -1,0 +1,26 @@
+/* Shared by every page: the service block, the catalog service line, the privacy link and the consent notice.
+   Colours come from the page's own tokens, so the block looks native on each cover palette. */
+.svc,.book-service,.consent{--s-link:var(--link-ink,var(--wine,var(--accent)));--s-ink:var(--deep-ink,var(--ink,var(--text)));--s-quiet:var(--quiet-ink,var(--muted,var(--text-muted,#596777)));--s-rule:var(--document-rule,var(--rule,var(--border,var(--line))));--s-page:var(--arrival-stock,var(--surface,var(--paper,var(--card-bg))))}
+.svc .svc-text{max-width:60ch;margin:0 0 12px}
+.svc .svc-link{display:inline-block;padding:12px 20px;border:1px solid var(--s-link);font-weight:700;font-size:17px;line-height:1.35;color:var(--s-link);text-decoration:none;transition:background-color .18s}
+.svc .svc-link:hover{background:color-mix(in srgb,var(--s-link) 8%,transparent)}
+.svc.copy .svc-link,.svc.toc-section .svc-link{border-radius:6px}
+.svc .svc-link span,.book-service a span{display:inline-block;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.svc .svc-link:hover span,.book-service a:hover span{transform:translateX(4px)}
+.svc .svc-by{margin:10px 0 0;color:var(--s-quiet);font-size:14px}
+.book-service{margin:14px 0 0;color:var(--s-quiet);font-size:15px;line-height:1.5}
+.book-service a{display:inline-flex;align-items:center;gap:.4em;min-height:44px;color:var(--s-link);font-weight:600;text-underline-offset:4px}
+.consent{position:fixed;z-index:30;left:16px;right:16px;bottom:16px;max-width:460px;padding:16px;background:var(--s-page);color:var(--s-ink);border:1px solid var(--s-rule);box-shadow:0 8px 28px rgba(20,24,28,.16);font-size:15px;line-height:1.5}
+.consent p{margin:0 0 10px;font-size:15px}
+.consent div{display:flex;gap:10px}
+.consent button{flex:1;min-height:44px;padding:8px 14px;border:1px solid var(--s-link);background:transparent;color:var(--s-link);font:inherit;font-weight:600;cursor:pointer}
+.consent button:focus-visible,.svc-link:focus-visible,.book-service a:focus-visible{outline:3px solid var(--s-link);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.svc-link span,.book-service a span{transition:none!important}}
+/* Phone polish for the two older page templates */
+@media(max-width:820px){
+.hero .edition{text-transform:none;letter-spacing:0}
+.sticky-download{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
+.sticky-download~footer{padding-bottom:64px}
+.synopsis-box,.toc-section,.author-section{padding:20px!important}
+.mobile-sticky-cta{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
+}

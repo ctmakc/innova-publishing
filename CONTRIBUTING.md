@@ -1,0 +1,17 @@
+# Publishing a book
+
+1. Add the page folder, the files in `assets/`, the catalog card, the sitemap entry and the README entry.
+2. Add the book to `services.json`: the folder name, a short id and the service page that fits its topic. Describe only what that service page says.
+3. Run `npm run sync` (Node 22+). It adds the visit counter, the service block, the catalog service line and the privacy link. It is safe to run again.
+4. Run `npm run check`. It must end with `OK: ready to publish.`
+5. Merge into `main`. GitHub runs the same check and publishes only if it passes; `innova-publishing.apps.mmix.biz` does the same.
+
+`npm run check` stops the release on a missing file, a broken link or anchor, a damaged EPUB, PDF or DOCX, a page without the counter, a book without its service link, and a page missing from the sitemap. Links to other sites stop it on 404, 410, 5xx or a dead domain. Sites that refuse robots, and sources printed inside a finished book, are only reported.
+
+After a push, wait for the "Check and publish" run before checking the live page. If it is red, the previous version of the site stays online.
+
+## Counter
+
+Google Analytics 4, property 571351399, `G-YHR6JRZPEN`, loaded by `assets/site.js` on `ctmakc.github.io` only.
+Events: `book_download` (book, format), `read_online` (book), `service_click` (book, service, placement).
+Block `googletagmanager.com` and `google-analytics.com` in automated browser tests.

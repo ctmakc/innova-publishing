@@ -1,0 +1,6 @@
+{
+  "framework": "static",
+  "build": "npm run build",
+  "output": "_site",
+  "spa": false
+}

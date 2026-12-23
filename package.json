@@ -1,0 +1,11 @@
+{
+  "name": "innova-publishing",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sync": "node tools/sync-pages.mjs",
+    "check": "node tools/check-site.mjs",
+    "build": "node tools/check-site.mjs && node tools/build-site.mjs"
+  }
+}
