@@ -22,5 +22,7 @@
 .sticky-download{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
 .sticky-download~footer{padding-bottom:64px}
 .synopsis-box,.toc-section,.author-section{padding:20px!important}
+/* one column: a sticky cover would lie on top of the text below it */
+.book-media{position:static!important}
 .mobile-sticky-cta{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
 }
