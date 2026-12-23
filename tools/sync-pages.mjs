@@ -14,7 +14,7 @@ const before = (html, needle, add, file) => {
 };
 const link = (slug, placement) => {
   const s = cfg.books[slug];
-  return `href="${esc(serviceUrl(cfg, slug))}" data-service="${s.id}" data-placement="${placement}"`;
+  return `href="${esc(serviceUrl(cfg, slug))}" data-service="${esc(s.url.replace(/^https:\/\/(www\.)?|\/$/g, ''))}" data-placement="${placement}"`;
 };
 function block(slug, kind) {
   const s = cfg.books[slug];
