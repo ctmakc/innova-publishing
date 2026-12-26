@@ -45,10 +45,10 @@
       "link": "Funding for AI and software projects in Canada"
     },
     "immigration-through-business": {
-      "id": "guide-08-immigration", "url": "https://innovacg.com/en/services/immigration", "by": "INNOVA Consulting Group",
-      "title": "Get help with business immigration",
-      "text": "INNOVA Consulting Group helps choose the route, assembles the documents and prepares the application alongside the company setup.",
-      "link": "Business immigration and relocation"
+      "id": "guide-08-immigration", "url": "https://innovacg.com/en/use-cases/relocate/relocate-business", "by": "INNOVA Consulting Group",
+      "title": "Get help moving your business",
+      "text": "INNOVA Consulting Group sets up the company in the new country first, then moves the assets, contracts and management.",
+      "link": "Relocate a business to another country"
     },
     "apple-developer-account-from-duns-to-the-app-store": {
       "id": "guide-09-apple-dev", "url": "https://mmix.biz/mobile-app-development", "by": "Marketing MIX",
