@@ -1,8 +1,8 @@
-// Puts the shared parts into every page: counter, styles, service block (from services.json), privacy link.
+// Puts the shared parts into every page: counter, styles, breadcrumbs, service and reference blocks (from services.json), privacy link.
 // Safe to run again: each part sits between markers and is replaced, never doubled.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, pages, NOT_BOOKS, fileOf, read, esc, services, serviceUrl } from './lib.mjs';
+import { ROOT, BASE, pages, NOT_BOOKS, fileOf, read, esc, unesc, services, serviceUrl } from './lib.mjs';
 
 const cfg = services();
 const part = (name, html) => `<!-- ${name} -->${html}<!-- /${name} -->`;
@@ -24,19 +24,42 @@ function block(slug, kind) {
   if (kind === 'copy') return `<section class="copy svc" aria-labelledby="service-heading">${h}<div>${body}</div></section>`;
   return `<section class="toc-section svc" aria-labelledby="service-heading">${h}${body}</section>`;
 }
+const HOME = BASE.replace('innova-publishing/', '');
+/** Innova Publishing › Book catalog › this page: the visible line and the same path as BreadcrumbList. */
+function trail(page, html) {
+  const h1 = unesc(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1].replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+  return [['Innova Publishing', HOME], ['Book catalog', BASE], ...(page ? [[h1, `${BASE}${page}/`]] : [])];
+}
+const crumbs = (t) => `<nav class="crumbs" aria-label="Breadcrumb"><ol>${t.map(([n, u], i) => (i === t.length - 1
+  ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${u}">${esc(n)}</a></li>`)).join('')}</ol></nav>`;
+const crumbsLd = (t) => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: t.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) }).replace(/</g, '\\u003c')}</script>`;
+/** Reference pages on the book's topic: "refs" of the book, names in "references". */
+function refs(slug, kind) {
+  const list = `<ul class="refs-list">${cfg.books[slug].refs.map((r) => {
+    if (!cfg.references[r]) throw new Error(`services.json: no name for reference "${r}"`);
+    return `<li><a href="${HOME}${r}/">${esc(cfg.references[r])}</a></li>`;
+  }).join('')}</ul>`;
+  const h = '<h2 id="refs-heading">Reference pages on this topic</h2>';
+  if (kind === 'details') return `<section class="details-section" aria-labelledby="refs-heading">\n<div class="section-heading">${h}</div>\n${list}\n</section>`;
+  if (kind === 'copy') return `<section class="copy" aria-labelledby="refs-heading">${h}${list}</section>`;
+  return `<section class="toc-section" aria-labelledby="refs-heading">${h}${list}</section>`;
+}
 const ANCHORS = [['details', '<section class="details-section" aria-labelledby="details-heading">'], ['copy', '<section class="copy" aria-labelledby="edition">'], ['box', '<section class="author-section">']];
 
 for (const page of pages()) {
   const file = fileOf(page), up = page ? '../' : '';
   let html = read(file);
-  for (const n of ['site-head', 'service', 'site-foot']) html = strip(html, n);
-  html = before(html, '</head>', part('site-head', `<link rel="stylesheet" href="${up}assets/site.css"><script defer src="${up}assets/site.js"></script>`), file);
+  for (const n of ['site-head', 'crumbs', 'service', 'refs', 'site-foot']) html = strip(html, n);
+  html = before(html, '</head>', part('site-head', `<link rel="stylesheet" href="${up}assets/site.css"><script defer src="${up}assets/site.js"></script>${crumbsLd(trail(page, html))}`), file);
+  html = html.replace(/<main[^>]*>\n?/, (m) => `${m.trimEnd()}\n${part('crumbs', crumbs(trail(page, html)))}\n`);
   if (!NOT_BOOKS.includes(page)) {
     if (!cfg.books[page]) throw new Error(`${file}: add "${page}" to services.json`);
     html = html.replace(/<body(?: data-book="[^"]*")?/, `<body data-book="${cfg.books[page].id}"`);
     const hit = ANCHORS.find(([, a]) => html.includes(a));
     if (!hit) throw new Error(`${file}: no place for the service block`);
     html = before(html, hit[1], part('service', block(page, hit[0])), file);
+    if (cfg.books[page].refs) html = before(html, hit[1], part('refs', refs(page, hit[0])), file);
   }
   if (page === '') {
     let n = 0; // only the first cover loads at once, the rest wait until the reader scrolls to them
