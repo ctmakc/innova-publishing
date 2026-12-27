@@ -291,6 +291,11 @@
       max-width: 760px;
     }
     .hero .hero-tg { font-size: 1rem; margin-top: 0.9rem; }
+    .hero-fan { display: flex; margin-top: 1.4rem; overflow: hidden; padding: 4px 0 18px; }
+    .hero-fan a { flex: 0 0 34%; margin-right: -17.5%; box-shadow: -6px 0 16px rgba(34,37,42,.22); }
+    .hero-fan a:last-child { margin-right: 0; }
+    .hero-fan img { display: block; width: 100%; height: auto; }
+    @media (min-width: 821px) { .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; } .hero-fan { margin-top: 0; } }
     .hero-tg a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .hero-tg a:hover { color: var(--accent-hover); text-decoration: underline; }
     .catalog-section-title {
@@ -441,9 +446,12 @@
   <main>
 <!-- crumbs --><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="https://ctmakc.github.io/">Innova Publishing</a></li><li aria-current="page">Book catalog</li></ol></nav><!-- /crumbs -->
     <section class="hero">
+      <div class="hero-text">
       <h1>Innova Publishing Catalog</h1>
       <p>Independent open-access publisher of philosophical essays, technological strategy, and founder guides. All works are released under open Creative Commons licenses for study, reflection, and open discussion.</p>
       <p class="hero-tg"><a href="https://t.me/innovapublishing" rel="noopener">Follow new guides on Telegram →</a> <span>One practical idea a day from the guides.</span></p>
+      </div>
+      <div class="hero-fan"><a href="immigration-through-business/"><img src="assets/guide-08-immigration-en/cover-480.webp" width="480" height="720" alt="Cover: Immigration Through Business"></a><a href="starting-a-business-in-canada-from-idea-to-first-contract/"><img src="assets/guide-04-canada-biz-en/cover-480.webp" width="480" height="720" alt="Cover: Starting a Business in Canada"></a><a href="the-uae-and-dubai-zero-taxes-free-zones-and-life-as-an-entrepreneur/"><img src="assets/guide-12-uae-en/cover-480.webp" width="480" height="720" alt="Cover: The UAE and Dubai"></a><a href="trademarks-uspto-cipo-and-the-madrid-protocol/"><img src="assets/guide-11-trademark-en/cover-480.webp" width="480" height="720" alt="Cover: Trademarks"></a><a href="digital-nomad-taxes-banks-jurisdictions/"><img src="assets/guide-10-digital-nomad-en/cover-480.webp" width="480" height="720" alt="Cover: Digital Nomad 2027"></a></div>
     </section>
 
     <h2 class="catalog-section-title">Featured Books & Essays</h2>
