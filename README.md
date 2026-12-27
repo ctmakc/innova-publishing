@@ -8,7 +8,18 @@ Open digital library and catalog of books, philosophical essays, and founder gui
 
 ## Published Works
 
-### Latest Release: Digital Nomad 2027: Taxes, Banks, and Jurisdictions
+### Latest Release: Singapore: Asia’s Financial Hub for Entrepreneurs
+*By Maksym Stepanenko · 2027 · English*
+
+- **Book Page:** [https://ctmakc.github.io/innova-publishing/singapore-asias-financial-hub-for-entrepreneurs/](https://ctmakc.github.io/innova-publishing/singapore-asias-financial-hub-for-entrepreneurs/)
+- **Read Online (Web Reader):** [https://guides.mmix.biz/en/singapore/](https://guides.mmix.biz/en/singapore/)
+- **License:** CC BY-NC-ND 4.0 International
+- **Formats available:** EPUB, PDF
+- **Description:** A practical guide for entrepreneurs who are choosing Singapore for a company or for a family move. It explains the requirements for a Pte. Ltd. and a local director, the 17% corporate tax with relief in the first three years, personal income tax of up to 24%, the 9% GST, and the rules on foreign income. It covers the EntrePass, the ONE Pass, and the Employment Pass with its minimum salary of SGD 6,000 from 1 January 2027, as well as permanent residence and the GIP. Separate chapters deal with grants, licenses for crypto businesses, renting, schools, and National Service for sons. Rates, deadlines, and fees were checked against official sources in December 2026. Translated from the Russian. Prepared with the help of AI tools.
+
+---
+
+### Digital Nomad 2027: Taxes, Banks, and Jurisdictions
 *By Maksym Stepanenko · 2026 · English*
 
 - **Book Page:** [https://ctmakc.github.io/innova-publishing/digital-nomad-taxes-banks-jurisdictions/](https://ctmakc.github.io/innova-publishing/digital-nomad-taxes-banks-jurisdictions/)
