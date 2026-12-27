@@ -64,7 +64,9 @@ function bookList() {
   const li = [...read('index.html').matchAll(/<article class="book-card[^>]*>([\s\S]*?)<\/article>/g)].map(([, c]) => {
     const [, href, title] = c.match(/<h3 class="book-title">\s*<a href="([^"]+)">([\s\S]*?)<\/a>/);
     const about = [...c.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()).find((p) => !/^By /.test(p) && p.length > 60) ?? '';
-    const first = about.match(/^[\s\S]*?[.!?](?=\s+[A-Z]|$)/)?.[0] ?? about;
+    const line = about.match(/^[\s\S]*?[.!?](?=\s+[A-Z]|$)/)?.[0] ?? about;
+    // the list already says these are guides: keep what each one is about
+    const first = line.replace(/^An? (?:[a-z-]+ )?guide (to|for) (.)/, (_, w, c) => (w === 'to' ? c.toUpperCase() : `For ${c}`));
     return `<li><a href="../${href.replace(/^.*innova-publishing\//, '')}">${title.trim()}</a><p>${first}</p></li>`;
   });
   return `<section class="author-books" aria-labelledby="books-heading"><h2 id="books-heading">Books by the author</h2><ul>${li.join('')}</ul></section>`;
