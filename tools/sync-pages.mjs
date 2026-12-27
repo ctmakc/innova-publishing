@@ -98,7 +98,7 @@ for (const page of pages()) {
       return card.slice(0, at) + '\n        ' + part('service-line', `<p class="book-service">Related service: <a ${link(slug, 'catalog')}>${esc(cfg.books[slug].link)} <span aria-hidden="true">→</span></a></p>`) + card.slice(at);
     });
   }
-  if (page === 'author') html = before(html, '</main>', part('books', bookList()), file);
+  if (page === 'author') html = before(html, '</main>', part('books', bookList() + '<a class="author-bar" href="../">Open the book catalog</a>'), file);
   if (page !== 'privacy') {
     const p = `<a class="foot-privacy" href="${up}privacy/">Privacy</a>`;
     html = html.includes('</footer>') ? before(html, '</footer>', part('site-foot', p), file)
