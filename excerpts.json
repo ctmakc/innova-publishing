@@ -1,0 +1,97 @@
+{
+  "business-credit-score-from-zero-to-paydex-80": {
+    "chapter": 1,
+    "title": "Why Business Credit Matters More Than Personal Credit",
+    "file": "assets/guide-02-business-credit-en/book.epub",
+    "text": [
+      "Most entrepreneurs think about business credit only when they need money. That is a fundamental mistake. A company’s credit history is its financial reputation, and it works around the clock. Suppliers check it before extending payment terms, insurers before pricing a policy, prospective partners before signing a contract, and buyers of the business when they set a valuation.",
+      "The main misconception is “I have no credit because I never borrowed.” Having no credit is also a bad signal. Banks see a company with no credit history as an unpredictable risk. Start building your history right after you register the business, even if you do not need money right now."
+    ]
+  },
+  "sam-gov-and-us-government-contracts": {
+    "chapter": 1,
+    "title": "The US Government Procurement Market: $700 Billion a Year",
+    "file": "assets/guide-03-samgov-en/book.epub",
+    "text": [
+      "Why most entrepreneurs ignore this market: it seems complicated, bureaucratic, and open only to insiders. That is a myth. The US government procurement system is one of the most transparent and well-documented in the world. Every contract is published. Every requirement is public. Every tender winner is visible. The real barrier is knowledge of the system, not connections.",
+      "Types of procurement: contracts are direct payment for goods or services. Grants are funding for activity that does not require a direct deliverable. Cooperative agreements are a hybrid format. This book focuses on contracts, the most accessible format for a small business."
+    ]
+  },
+  "starting-a-business-in-canada-from-idea-to-first-contract": {
+    "chapter": 1,
+    "title": "The Canadian Business Climate: What to Know from Day One",
+    "file": "assets/guide-04-canada-biz-en/book.epub",
+    "text": [
+      "A two-level system: every business in Canada operates at two levels at once, federal and provincial. That means two registrations, two sets of rules, and sometimes two sets of taxes. For a foreign entrepreneur used to a single system (as in most European countries), this takes some adjustment."
+    ]
+  },
+  "ai-agents-for-small-business": {
+    "chapter": 1,
+    "title": "AI Agents: Why 2025 Was the Turning Point",
+    "file": "assets/guide-05-ai-agents-en/book.epub",
+    "text": [
+      "What is an AI agent? It is a program that receives a task, plans the steps on its own, uses tools (a browser, email, a database, APIs), makes decisions, and does the work. The key difference from ordinary AI (ChatGPT in a browser) is that an agent acts autonomously, with no human involved at every step.",
+      "Examples of what small businesses are already doing with AI agents: an agent processes incoming email, classifies requests, answers FAQs automatically, and creates tickets for complex cases—saving 3 hours a day. An agent monitors competitors, scrapes their prices, and updates your own price list. An agent takes leads from the website, qualifies them, and books meetings in the salesperson’s calendar. An agent reads a contract, extracts the key terms, and sends a summary to the lawyer."
+    ]
+  },
+  "seo-and-geo-2027": {
+    "chapter": 2,
+    "title": "Technical SEO: The Foundation Without Which Nothing Works",
+    "file": "assets/guide-06-seo-geo-en/book.epub",
+    "text": [
+      "Content and links are useless if a search engine cannot index your site properly. Set up the technical foundation correctly once, then watch for regressions after releases. For AI search, Google’s requirements are the same: the page must be indexed and eligible to show a snippet, and there are no other technical conditions.",
+      "Internal links distribute weight and show what matters most. Every important page gets links from several related pieces, and there should be no “orphans.” Breadcrumbs provide navigation and BreadcrumbList markup. Structure: cluster articles → pillar page → home page and product pages."
+    ]
+  },
+  "grants-for-tech-startups": {
+    "chapter": 1,
+    "title": "The Grant Landscape: Where the Money Is and How to Approach It",
+    "file": "assets/guide-07-grants-en/book.epub",
+    "text": [
+      "Three types of government funding: tax credits (SR&ED, the R&D Tax Credit) refund money you have already spent. This is the most valuable instrument because it needs no prior approval. Grants (IRAP, SBIR, OCE) are direct payments for specific projects. They require an application and a competition. Subsidized loans (BDC, SBA Microloan) are money you have to repay, but on much better terms than commercial loans."
+    ]
+  },
+  "immigration-through-business": {
+    "chapter": 1,
+    "title": "A Map of Entrepreneur Visas",
+    "file": "assets/guide-08-immigration-en/book.epub",
+    "text": [
+      "What immigration officers check: that the business is real (not a shell created only for the visa). Your role (an active entrepreneur, not an investor). Creation of jobs for local citizens. Scalability (growth potential, not a small family business). Financial stability (you have the funds to live on while the business grows)."
+    ]
+  },
+  "apple-developer-account-from-duns-to-the-app-store": {
+    "chapter": 2,
+    "title": "DUNS Number for Apple: Getting and Verifying It",
+    "file": "assets/guide-09-apple-dev-en/book.epub",
+    "text": [
+      "To register a corporate Apple Developer Account, an organization must have a D-U-N-S Number—a 9-digit identifier from Dun & Bradstreet. Apple uses D&B to verify that your company exists. Without a DUNS, you cannot register an organization account.",
+      "Why Apple requires a DUNS: Apple does not simply trust the documents you upload. The D-U-N-S Number lets Apple independently verify that the company exists through the D&B database, which contains data from government registries. This reduces the registration of fraudulent accounts."
+    ]
+  },
+  "digital-nomad-taxes-banks-jurisdictions": {
+    "chapter": 1,
+    "title": "Myths and Reality of Digital Nomad Life",
+    "file": "assets/guide-10-digital-nomad-en/book.epub",
+    "text": [
+      "“Zero tax” in Dubai, “don’t pay anywhere” by traveling forever, “register a company on an island and live free”—social media is full of this kind of advice. Most of it is wrong, illegal, or works only in very narrow situations. Let’s look at the reality.",
+      "Legal optimization is real, but it requires planning. Legal means: officially becoming a tax resident of a low-tax jurisdiction. Actually living there for enough time. Closing your tax ties with the country you left. Declaring income in the country of residence. Thousands of people do this lawfully. Illegal: actually living in a high-tax country and “saying” you are a Dubai resident. That is tax fraud."
+    ]
+  },
+  "trademarks-uspto-cipo-and-the-madrid-protocol": {
+    "chapter": 1,
+    "title": "Why You Need a Trademark and What It Protects",
+    "file": "assets/guide-11-trademark-en/book.epub",
+    "text": [
+      "A trademark is a symbol (a word, logo, slogan, color, or sound) that distinguishes your goods or services from those of your competitors. Registering a trademark gives you the exclusive right to use that symbol in a particular jurisdiction and in particular classes of goods and services.",
+      "What a trademark does NOT protect: it does not protect the idea behind a product. It does not stop someone from selling a similar product (only from using a similar name or logo). It does not work outside the jurisdictions where it is registered. It does not replace a patent (for inventions) or copyright (for creative works)."
+    ]
+  },
+  "portugal-nhr-tech-visa-and-life-under-the-atlantic-sun": {
+    "chapter": 4,
+    "title": "Registering a Company in Portugal",
+    "file": "assets/guide-13-portugal-en/book.epub",
+    "text": [
+      "You can open a company in Portugal quickly and cheaply. The main form for a small business is the Lda (sociedade por quotas, the equivalent of an LLC). For a single owner, it is the Sociedade Unipessoal por Quotas (Unipessoal Lda)."
+    ]
+  }
+}

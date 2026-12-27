@@ -36,3 +36,14 @@
 .book-media{position:static!important}
 .mobile-sticky-cta{padding-block:9px max(9px,env(safe-area-inset-bottom))!important}
 }
+/* A passage from the book */
+.excerpt blockquote{margin:0;max-width:64ch}
+.excerpt blockquote p{margin:0 0 12px}
+.excerpt blockquote p:last-child{margin-bottom:0}
+.excerpt .excerpt-src{margin:0 0 12px;color:var(--quiet-ink,var(--muted,var(--text-muted,#596777)));font-size:15px}
+/* Author page: the list of books */
+.author-books{grid-column:1/-1;border-top:1px solid var(--line);padding-top:32px}
+.author-books h2{font:normal 28px/1.25 Georgia,serif;margin:0 0 16px}
+.author-books ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:20px 48px}
+.author-books li a{display:inline;font-weight:600}
+.author-books li p{margin:4px 0 0;font-size:16px;line-height:1.5}

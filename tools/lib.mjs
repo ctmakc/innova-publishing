@@ -6,6 +6,7 @@ export const GA_ID = 'G-YHR6JRZPEN';
 export const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 export const exists = (p) => fs.existsSync(path.join(ROOT, p));
 export const services = () => JSON.parse(read('services.json'));
+export const excerpts = () => JSON.parse(read('excerpts.json'));
 /** Every page folder; '' is the catalog. */
 export const pages = () => ['', ...fs.readdirSync(ROOT, { withFileTypes: true })
   .filter((d) => d.isDirectory() && !d.name.startsWith('.') && exists(`${d.name}/index.html`) && d.name !== '_site').map((d) => d.name).sort()];

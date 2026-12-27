@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
-import { ROOT, BASE, GA_ID, pages, NOT_BOOKS, fileOf, read, exists, unesc, services, serviceUrl } from './lib.mjs';
+import { ROOT, BASE, GA_ID, pages, NOT_BOOKS, fileOf, read, exists, unesc, services, serviceUrl, excerpts } from './lib.mjs';
 
 const errors = [], warnings = [];
 const bad = (where, what) => errors.push(`${where}: ${what}`);
@@ -63,7 +63,7 @@ for (const page of pages()) {
   const canon = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   if (canon !== BASE + (page ? `${page}/` : '')) bad(file, `canonical is ${canon ?? 'missing'}`);
   const up = page ? '../' : '';
-  if (!html.includes(`<script defer src="${up}assets/site.js"></script>`)) bad(file, 'no visit counter: run "npm run sync"');
+  if (!new RegExp(`<script defer src="${up.replaceAll('.', '\\.')}assets/site\\.js\\?v=[0-9a-f]{8}"></script>`).test(html)) bad(file, 'no visit counter: run "npm run sync"');
   if (NOT_BOOKS.includes(page)) continue;
   if (!cfg.books[page]) { bad(file, 'the book has no service in services.json'); continue; }
   const want = serviceUrl(cfg, page).replace(/&/g, '&amp;');
@@ -128,6 +128,13 @@ function epub(f) {
       else if (h && /html$/i.test(target) && !new RegExp(`\\s(?:id|name)="${h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(z.get(target).toString())) bad(f, `broken anchor inside the book: ${name} -> ${u}`);
     }
   }
+}
+// A passage on a book page must be in the book, word for word
+const plain = (s) => unesc(s.replace(/<[^>]+>/g, '').replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&nbsp;/g, ' ')).replace(/\s+/g, ' ').trim();
+for (const [slug, x] of Object.entries(excerpts())) {
+  const text = [...unzip(fs.readFileSync(path.join(ROOT, x.file)))].filter(([n]) => /\.x?html$/i.test(n)).map(([, d]) => plain(d.toString())).join(' ');
+  for (const p of [x.title, ...x.text]) if (!text.includes(p)) bad('excerpts.json', `${slug}: not in the book: ${p.slice(0, 60)}`);
+  if (!read(fileOf(slug)).includes('<!-- excerpt -->')) bad(fileOf(slug), 'no excerpt: run "npm run sync"');
 }
 const SIGN = { '.png': '89504e47', '.jpg': 'ffd8ff', '.woff2': '774f4632' };
 for (const f of assets) {
