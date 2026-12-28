@@ -1,4 +1,4 @@
-/* Visit counter (Google Analytics 4) for the live catalog only.
+/* Visit counter (Google Analytics 4) for the live catalog and the reference pages on ctmakc.github.io (those also load consent.css).
    Europe, the UK and Switzerland: nothing is stored until the reader agrees. Elsewhere visits are counted at once.
    Events: book_download {book, format}, read_online {book}, service_click {book, service, placement}. */
 (() => {
@@ -45,8 +45,12 @@
     if (document.querySelector('.consent')) return;
     const box = document.createElement('section');
     box.className = 'consent';
-    box.setAttribute('aria-label', 'Visit counter');
-    box.innerHTML = '<p>May we count your visit with Google Analytics? It shows us which books people read.</p><div><button type="button" data-v="no">No</button><button type="button" data-v="yes">Yes</button></div>';
+    const [label, text, no, yes] = {
+      ru: ['Счётчик посещений', 'Можно учесть ваш визит в Google Analytics? Так мы видим, какие материалы читают.', 'Нет', 'Да'],
+      uk: ['Лічильник відвідувань', 'Можна врахувати ваш візит у Google Analytics? Так ми бачимо, які матеріали читають.', 'Ні', 'Так'],
+    }[document.documentElement.lang] || ['Visit counter', 'May we count your visit with Google Analytics? It shows us which books and pages people read.', 'No', 'Yes'];
+    box.setAttribute('aria-label', label);
+    box.innerHTML = '<p>' + text + '</p><div><button type="button" data-v="no">' + no + '</button><button type="button" data-v="yes">' + yes + '</button></div>';
     box.addEventListener('click', (e) => {
       const v = e.target.dataset && e.target.dataset.v;
       if (!v) return;

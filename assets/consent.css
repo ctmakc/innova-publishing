@@ -1,0 +1,8 @@
+/* Consent notice and privacy link for the reference pages (separate repositories) that load site.js.
+   Their styles must not pick up the rest of site.css. Colours come from each page, with system colours as the last resort. */
+.consent{--c-ink:var(--deep-ink,var(--ink,var(--text,CanvasText)));--c-page:var(--arrival-stock,var(--surface,var(--sheet,var(--paper,var(--bg,Canvas)))));--c-link:var(--link-ink,var(--link,var(--accent,LinkText)));--c-rule:var(--document-rule,var(--rule,var(--border,var(--line,GrayText))));position:fixed;z-index:30;left:16px;right:16px;bottom:16px;box-sizing:border-box;max-width:460px;margin:0;padding:16px;background:var(--c-page);color:var(--c-ink);border:1px solid var(--c-rule);box-shadow:0 8px 28px rgba(20,24,28,.16);font-size:15px;line-height:1.5;text-align:left}
+.consent p{max-width:none;margin:0 0 10px;font-size:15px;color:inherit}
+.consent div{display:flex;gap:10px}
+.consent button{flex:1;min-height:44px;padding:8px 14px;border:1px solid var(--c-link);border-radius:0;background:transparent;color:var(--c-link);font:inherit;font-weight:600;cursor:pointer}
+.consent button:focus-visible{outline:3px solid var(--c-link);outline-offset:3px}
+.foot-privacy a{display:inline-flex;align-items:center;min-height:44px}
