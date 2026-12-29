@@ -8,7 +8,18 @@ Open digital library and catalog of books, philosophical essays, and founder gui
 
 ## Published Works
 
-### Latest Release: Singapore: Asia’s Financial Hub for Entrepreneurs
+### Latest Release: Estonia: e-Residency, Corporate Income Tax, and the Digital Country
+*By Maksym Stepanenko · 2027 · English*
+
+- **Book Page:** [https://ctmakc.github.io/innova-publishing/estonia-e-residency-corporate-income-tax-and-the-digital-country/](https://ctmakc.github.io/innova-publishing/estonia-e-residency-corporate-income-tax-and-the-digital-country/)
+- **Read Online (Web Reader):** [https://guides.mmix.biz/en/estonia/](https://guides.mmix.biz/en/estonia/)
+- **License:** CC BY-NC-ND 4.0 International
+- **Formats available:** EPUB, PDF
+- **Description:** How to obtain an Estonian e-resident’s digital ID, open an OÜ company, and run it from another country. The guide covers the 22/78 tax on distributed profit, 24% VAT, 33% social tax, and the 2027 state fees: 165 euros for the card and 200 or 265 euros for company registration. Separate sections explain the restrictions for citizens of Russia and Belarus, visas for start-ups and remote work, a residence permit with an investment from 65,000 euros, the immigration quota, and citizenship. The content was checked against official sources in December 2026. Translated from the Russian. Prepared with the help of AI tools.
+
+---
+
+### Singapore: Asia’s Financial Hub for Entrepreneurs
 *By Maksym Stepanenko · 2027 · English*
 
 - **Book Page:** [https://ctmakc.github.io/innova-publishing/singapore-asias-financial-hub-for-entrepreneurs/](https://ctmakc.github.io/innova-publishing/singapore-asias-financial-hub-for-entrepreneurs/)

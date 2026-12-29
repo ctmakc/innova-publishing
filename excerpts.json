@@ -101,5 +101,14 @@
     "text": [
       "Registering a company gives you no right to live in the country, so a foreigner who wants to work in their own company in Singapore needs a pass. Work passes are issued by the Ministry of Manpower (MOM), while permanent residence is handled by the Immigration & Checkpoints Authority (ICA)."
     ]
+  },
+  "estonia-e-residency-corporate-income-tax-and-the-digital-country": {
+    "chapter": 5,
+    "title": "An Estonian Company with an Owner Abroad: Taxes and Reports",
+    "file": "assets/guide-15-estonia-en/book.epub",
+    "text": [
+      "An OÜ with a foreign owner is still a fully fledged Estonian company. It has a number in the public register, issues invoices, and receives a VAT identification number once it registers for VAT. The main question for such an owner is where to pay tax when the work is done in another country.",
+      "A company founded under Estonian law is treated as a resident of Estonia, while another country applies its own rules. EMTA states that an Estonian company’s income is also taxed abroad when the company is managed from there. If you run the business alone from home, the company may acquire a permanent establishment or a second tax residency in that country."
+    ]
   }
 }
