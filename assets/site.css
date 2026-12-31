@@ -49,3 +49,5 @@
 .author-books li p{margin:4px 0 0;font-size:16px;line-height:1.5}
 .author-bar{display:none!important}
 @media(max-width:720px){.author-bar{position:fixed;z-index:10;left:16px;right:16px;bottom:max(12px,env(safe-area-inset-bottom));display:flex!important;justify-content:center;min-height:48px;border-radius:6px;background:var(--accent);color:var(--paper);font-weight:600;text-decoration:none;box-shadow:0 6px 20px rgba(20,24,28,.18)}.author-bar:hover{text-decoration:none}main:has(.author-bar){padding-bottom:96px}}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
