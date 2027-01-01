@@ -14,4 +14,7 @@ export const NOT_BOOKS = ['', 'author', 'privacy'];
 export const fileOf = (page) => (page ? `${page}/index.html` : 'index.html');
 export const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 export const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-export const serviceUrl = (cfg, slug) => `${cfg.books[slug].url}?${cfg.utm}&utm_content=${cfg.books[slug].id}`;
+export function serviceUrl(cfg, slug) {
+  const book = cfg.books[slug];
+  return book.utm === false ? book.url : `${book.url}?${cfg.utm}&utm_content=${book.id}`;
+}

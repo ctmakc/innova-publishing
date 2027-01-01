@@ -8,7 +8,18 @@ Open digital library and catalog of books, philosophical essays, and founder gui
 
 ## Published Works
 
-### Latest Release: Estonia: e-Residency, Corporate Income Tax, and the Digital Country
+### Latest Release: Georgia: 1% small business tax, Virtual Zone, and residence permits
+*By Maksym Stepanenko · 2027 · English*
+
+- **Book Page:** [https://ctmakc.github.io/innova-publishing/georgia-1-percent-small-business-tax-virtual-zone-and-residence-permits/](https://ctmakc.github.io/innova-publishing/georgia-1-percent-small-business-tax-virtual-zone-and-residence-permits/)
+- **Read Online (Web Reader):** [https://guides.mmix.biz/en/georgia/](https://guides.mmix.biz/en/georgia/)
+- **License:** CC BY-NC-ND 4.0 International
+- **Formats available:** EPUB, PDF
+- **Description:** A practical guide to registering a business in Georgia and moving to Tbilisi. Maksym Stepanenko explains who qualifies for the 1% small business tax and how the Virtual Zone rules apply to software exports. He compares bank account requirements for non-residents and looks at rents and daily expenses in Tbilisi. A relocation checklist covers the right to work and residence permits, from the first weeks in Georgia through the end of the first year. Translated from the Russian. Prepared with the help of AI tools.
+
+---
+
+### Estonia: e-Residency, Corporate Income Tax, and the Digital Country
 *By Maksym Stepanenko · 2027 · English*
 
 - **Book Page:** [https://ctmakc.github.io/innova-publishing/estonia-e-residency-corporate-income-tax-and-the-digital-country/](https://ctmakc.github.io/innova-publishing/estonia-e-residency-corporate-income-tax-and-the-digital-country/)
