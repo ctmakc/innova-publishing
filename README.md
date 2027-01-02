@@ -8,7 +8,18 @@ Open digital library and catalog of books, philosophical essays, and founder gui
 
 ## Published Works
 
-### Latest Release: Georgia: 1% small business tax, Virtual Zone, and residence permits
+### Latest Release: Malta: taxes, residence permits, and the MGA license
+*By Maksym Stepanenko · 2027 · English*
+
+- **Book Page:** [https://ctmakc.github.io/innova-publishing/malta-taxes-residence-permits-and-the-mga-license/](https://ctmakc.github.io/innova-publishing/malta-taxes-residence-permits-and-the-mga-license/)
+- **Read Online (Web Reader):** [https://guides.mmix.biz/en/malta/](https://guides.mmix.biz/en/malta/)
+- **License:** CC BY-NC-ND 4.0 International
+- **Formats available:** EPUB, PDF
+- **Description:** A practical guide for entrepreneurs who are choosing Malta for a company or a move. It covers the taxation of non-domiciled residents with a €5,000 minimum where foreign income is at least €35,000, the 35% corporate rate with a shareholder refund, the 15% final tax option, and the new Individual Tax Programme with a €35,000 minimum tax from 1 January 2027. The book also explains MGA license fees and capital, the cost of permanent residence under the MPRP, company registration, and reporting deadlines. Citizenship by investment is described as closed, following the EU Court of Justice judgment of 29 April 2025 and Act XXI of 2025. Rates, deadlines, and fees were checked against official sources in December 2026. Translated from the Russian. Prepared with the help of AI tools.
+
+---
+
+### Georgia: 1% small business tax, Virtual Zone, and residence permits
 *By Maksym Stepanenko · 2027 · English*
 
 - **Book Page:** [https://ctmakc.github.io/innova-publishing/georgia-1-percent-small-business-tax-virtual-zone-and-residence-permits/](https://ctmakc.github.io/innova-publishing/georgia-1-percent-small-business-tax-virtual-zone-and-residence-permits/)

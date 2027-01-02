@@ -120,6 +120,13 @@
       "text": "The plan starts with choosing a company structure in the destination country. It then covers how to transfer assets and move management to the new location.",
       "link": "Stages of a business relocation"
     },
+    "malta-taxes-residence-permits-and-the-mga-license": {
+      "refs": ["company-structure-tax-tables", "offshore-jurisdiction-comparisons", "corporate-kyc-kyb-checklist"],
+      "id": "guide-17-malta", "url": "https://innovacg.com/en/services/incorporation", "by": "INNOVA Consulting Group",
+      "title": "Set up a company abroad",
+      "text": "INNOVA Consulting Group advises on jurisdiction and entity type, handles name reservation, filing and registered address, and prepares the corporate and bank onboarding pack.",
+      "link": "Company formation abroad"
+    },
     "pagespeed-insights": {
       "refs": ["small-business-website-checklist-canada"],
       "id": "guide-32-pagespeed-insights", "url": "https://mmix.biz/website-rescue-and-migration", "by": "Marketing MIX",
